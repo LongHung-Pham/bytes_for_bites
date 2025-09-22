@@ -1,0 +1,95 @@
+Proteome Id,Organism,Organism Id,Protein count,BUSCO,CPD,Name_short
+UP000015105,Aegilops tauschii subsp. strangulata (Goatgrass),200361,214162,"C:97.2%[S:26.3%,D:70.9%],F:1.0%,M:1.8%,n:4896",Unknown,Goatgrass
+UP000324705,Triticum turgidum subsp. durum (Durum wheat) (Triticum durum),4567,188121,"C:96.7%[S:9.7%,D:87.0%],F:0.7%,M:2.6%,n:4896",Unknown,Durum wheat
+UP000019116,Triticum aestivum (Wheat),4565,130691,"C:99.6%[S:1.3%,D:98.2%],F:0.1%,M:0.4%,n:4896",Outlier (high value),Wheat
+UP000289738,Arachis hypogaea (Peanut),3818,97595,"C:95.2%[S:18.1%,D:77.1%],F:0.4%,M:4.4%,n:5366",Outlier (high value),Peanut
+UP000215914,Helianthus annuus (Common sunflower),4232,88555,"C:98.3%[S:5.8%,D:92.5%],F:0.3%,M:1.4%,n:2326",Outlier (high value),Common sunflower
+UP000594638,Olea europaea subsp. europaea,158383,78352,"C:97.1%[S:48.2%,D:49.0%],F:0.9%,M:2.0%,n:2326",Outlier (high value),Olea europaea subsp. europaea
+UP000289340,Glycine soja (Wild soybean),3848,75060,"C:99.0%[S:24.7%,D:74.2%],F:0.4%,M:0.7%,n:5366",Outlier (high value),Wild soybean
+UP000008827,Glycine max (Soybean) (Glycine hispida),3847,74858,"C:99.2%[S:25.5%,D:73.7%],F:0.2%,M:0.6%,n:5366",Unknown,Soybean
+UP001231189,Lolium multiflorum (Italian ryegrass) (Lolium perenne subsp. multiflorum),4521,67259,"C:82.5%[S:66.2%,D:16.3%],F:1.1%,M:16.4%,n:4896",Unknown,Italian ryegrass
+UP000032304,Gossypium raimondii (Peruvian cotton) (Gossypium klotzschianum subsp. raimondii),29730,66534,"C:98.1%[S:40.8%,D:57.3%],F:0.9%,M:0.9%,n:2326",Unknown,Peruvian cotton
+UP001058974,Pisum sativum (Garden pea) (Lathyrus oleraceus),3888,64176,"C:95.0%[S:66.6%,D:28.4%],F:0.5%,M:4.5%,n:5366",Outlier (high value),Garden pea
+UP000007305,Zea mays (Maize),4577,63237,"C:96.6%[S:43.2%,D:53.4%],F:0.8%,M:2.6%,n:4896",Close to standard (high value),Maize
+UP000236291,Trifolium pratense (Red clover),57577,60146,"C:77.5%[S:73.0%,D:4.5%],F:17.7%,M:4.8%,n:5366",Unknown,Red clover
+UP000636709,Digitaria exilis,1010633,60043,"C:95.0%[S:17.3%,D:77.7%],F:0.6%,M:4.4%,n:4896",Unknown,Digitaria exilis
+UP000032141,Brassica oleracea var. oleracea,109376,58535,"C:94.8%[S:85.9%,D:8.8%],F:0.9%,M:4.4%,n:4596",Unknown,Brassica oleracea var. oleracea
+UP000028999,Brassica napus (Rape),3708,57440,"C:78.3%[S:44.5%,D:33.8%],F:1.3%,M:20.3%,n:4596",Unknown,Rape
+UP000002051,Medicago truncatula (Barrel medic) (Medicago tribuloides),3880,57064,"C:98.5%[S:80.8%,D:17.8%],F:0.5%,M:1.0%,n:5366",Unknown,Barrel medic
+UP000015106,Triticum urartu (Red wild einkorn) (Crithodium urartu),4572,54204,"C:83.0%[S:58.0%,D:25.0%],F:2.7%,M:14.3%,n:4896",Close to standard (high value),Red wild einkorn
+UP000324897,Eragrostis curvula (weeping love grass),38414,53658,"C:90.1%[S:63.2%,D:26.9%],F:1.3%,M:8.6%,n:4896",Unknown,weeping love grass
+UP000011115,Solanum tuberosum (Potato),4113,53106,"C:81.7%[S:61.9%,D:19.8%],F:2.7%,M:15.5%,n:5950",Unknown,Potato
+UP000006729,Populus trichocarpa (Western balsam poplar) (Populus balsamifera subsp. trichocarpa),3694,51057,"C:98.9%[S:30.3%,D:68.6%],F:0.2%,M:0.9%,n:2326",Unknown,Western balsam poplar
+UP001187192,Ficus carica (Common fig),3494,50478,"C:88.4%[S:84.2%,D:4.2%],F:6.3%,M:5.3%,n:2326",Unknown,Common fig
+UP000059680,Oryza sativa subsp. japonica (Rice),39947,48897,"C:84.4%[S:78.1%,D:6.3%],F:5.0%,M:10.6%,n:4896",Standard,Rice
+UP000006727,Physcomitrium patens (Spreading-leaved earth moss) (Physcomitrella patens),3218,47782,"C:88.7%[S:1.1%,D:87.6%],F:1.4%,M:9.9%,n:1614",Unknown,Spreading-leaved earth moss
+UP000075243,Cajanus cajan (Pigeon pea) (Cajanus indicus),3821,47151,"C:89.5%[S:86.9%,D:2.6%],F:3.9%,M:6.7%,n:5366",Close to standard (high value),Pigeon pea
+UP000298652,Setaria viridis (Green bristlegrass) (Setaria italica subsp. viridis),4556,46514,"C:99.4%[S:70.9%,D:28.5%],F:0.2%,M:0.4%,n:4896",Unknown,Green bristlegrass
+UP000006591,Oryza nivara (Indian wild rice) (Oryza sativa f. spontanea),4536,46176,"C:95.8%[S:69.2%,D:26.6%],F:0.9%,M:3.3%,n:4896",Unknown,Indian wild rice
+UP000008022,Oryza rufipogon (Brownbeard rice) (Asian wild rice),4529,45598,"C:95.6%[S:71.8%,D:23.8%],F:1.4%,M:2.9%,n:4896",Unknown,Brownbeard rice
+UP000238479,Rosa chinensis (China rose),74649,45026,"C:97.1%[S:93.3%,D:3.7%],F:1.2%,M:1.7%,n:2326",Close to standard (high value),China rose
+UP000008810,Brachypodium distachyon (Purple false brome) (Trachynia distachya),15368,44786,"C:99.0%[S:66.2%,D:32.9%],F:0.2%,M:0.8%,n:4896",Close to standard (high value),Purple false brome
+UP000026961,Oryza glumipatula,40148,44731,"C:95.0%[S:70.4%,D:24.6%],F:1.2%,M:3.7%,n:4896",Standard,Oryza glumipatula
+UP000235145,Lactuca sativa (Garden lettuce),4236,44035,"C:90.7%[S:87.0%,D:3.7%],F:1.7%,M:7.7%,n:2326",Unknown,Garden lettuce
+UP000290289,Malus domestica (Apple) (Pyrus malus),3750,42478,"C:92.5%[S:61.2%,D:31.3%],F:1.2%,M:6.2%,n:2326",Standard,Apple
+UP000316621,Papaver somniferum (Opium poppy),3469,41355,"C:86.5%[S:42.2%,D:44.3%],F:3.3%,M:10.2%,n:1614",Standard,Opium poppy
+UP000000768,Sorghum bicolor (Sorghum) (Sorghum vulgare),4558,41380,"C:98.9%[S:73.9%,D:25.0%],F:0.3%,M:0.8%,n:4896",Standard,Sorghum
+UP000026915,Theobroma cacao (Cacao) (Cocoa),3641,40609,"C:99.3%[S:59.1%,D:40.2%],F:0.2%,M:0.5%,n:2326",Unknown,Cacao
+UP000012960,Musa acuminata subsp. malaccensis (Wild banana) (Musa malaccensis),214687,40347,"C:96.2%[S:62.8%,D:33.4%],F:2.6%,M:1.2%,n:3236",Unknown,Wild banana
+UP000008021,Oryza meridionalis,40149,40192,"C:83.1%[S:56.8%,D:26.3%],F:1.4%,M:15.5%,n:4896",Unknown,Oryza meridionalis
+UP000026960,Oryza barthii,65489,40214,"C:91.4%[S:73.3%,D:18.1%],F:3.3%,M:5.3%,n:4896",Unknown,Oryza barthii
+UP000004995,Setaria italica (Foxtail millet) (Panicum italicum),4555,39467,"C:94.2%[S:80.6%,D:13.5%],F:2.1%,M:3.7%,n:4896",Unknown,Foxtail millet
+UP000006548,Arabidopsis thaliana (Mouse-ear cress),3702,39275,"C:98.6%[S:63.9%,D:34.7%],F:0.2%,M:1.2%,n:4596",Unknown,Mouse-ear cress
+UP000594261,Quercus lobata (Valley oak),97700,38593,"C:92.3%[S:81.1%,D:11.1%],F:3.1%,M:4.7%,n:2326",Unknown,Valley oak
+UP000006882,Prunus persica (Peach) (Amygdalus persica),3760,38732,"C:99.1%[S:59.5%,D:39.6%],F:0.3%,M:0.6%,n:2326",Close to standard (high value),Peach
+UP000244336,Panicum hallii var. hallii,1504633,38607,"C:98.9%[S:77.9%,D:21.0%],F:0.3%,M:0.7%,n:4896",Standard,Panicum hallii var. hallii
+UP000026962,Oryza punctata (Red rice),4537,38431,"C:94.7%[S:68.4%,D:26.3%],F:1.6%,M:3.7%,n:4896",Unknown,Red rice
+UP000235220,Juglans regia (English walnut),51240,38418,"C:99.4%[S:60.9%,D:38.5%],F:0.1%,M:0.5%,n:2326",Close to standard (high value),English walnut
+UP000594263,Kalanchoe fedtschenkoi (Lavender scallops) (South American air plant),63787,38377,"C:90.5%[S:53.7%,D:36.8%],F:3.3%,M:6.3%,n:2326",Unknown,Lavender scallops
+UP000321393,Cucumis melo var. makuwa (Oriental melon),1194695,37791,"C:79.8%[S:78.0%,D:1.8%],F:6.0%,M:14.1%,n:2326",Standard,Oriental melon
+UP000007015,Oryza sativa subsp. indica (Rice),39946,37382,"C:93.4%[S:90.7%,D:2.8%],F:2.4%,M:4.2%,n:4896",Standard,Rice
+UP000032180,Leersia perrieri,77586,36779,"C:93.7%[S:68.8%,D:24.9%],F:1.7%,M:4.7%,n:4896",Unknown,Leersia perrieri
+UP000091857,Manihot esculenta (Cassava) (Jatropha manihot),3983,36163,"C:99.4%[S:44.9%,D:54.5%],F:0.2%,M:0.3%,n:2326",Unknown,Cassava
+UP000011116,Hordeum vulgare subsp. vulgare (Domesticated barley),112509,35907,"C:94.0%[S:83.8%,D:10.2%],F:0.4%,M:5.6%,n:4896",Standard,Domesticated barley
+UP000077755,Daucus carota subsp. sativus (Carrot),79200,35531,"C:98.4%[S:93.1%,D:5.2%],F:0.5%,M:1.1%,n:2326",Unknown,Carrot
+UP000222542,Capsicum annuum (Capsicum pepper),4072,35548,"C:90.0%[S:87.8%,D:2.2%],F:3.3%,M:6.8%,n:5950",Unknown,Capsicum pepper
+UP000265515,Chara braunii (Braun's stonewort),69332,35576,"C:72.2%[S:65.4%,D:6.8%],F:11.5%,M:16.2%,n:425",Unknown,Braun's stonewort
+UP000087766,Vigna radiata var. radiata (Mung bean) (Phaseolus aureus),3916,35035,"C:98.6%[S:64.1%,D:34.5%],F:0.2%,M:1.2%,n:5366",Standard,Mung bean
+UP000004994,Solanum lycopersicum (Tomato) (Lycopersicon esculentum),4081,34663,"C:92.4%[S:90.2%,D:2.2%],F:2.6%,M:5.1%,n:5950",Standard,Tomato
+UP000596660,Chenopodium quinoa (Quinoa),63459,33949,"C:86.4%[S:46.7%,D:39.7%],F:3.8%,M:9.8%,n:2326",Unknown,Quinoa
+UP000053144,Phaseolus angularis (Azuki bean) (Vigna angularis),3914,33730,"C:87.8%[S:86.1%,D:1.7%],F:3.0%,M:9.2%,n:5366",Unknown,Azuki bean
+UP000001514,Selaginella moellendorffii (Spikemoss),88036,33150,"C:77.6%[S:12.6%,D:65.0%],F:5.7%,M:16.7%,n:1614",Unknown,Spikemoss
+UP000241394,Actinidia chinensis var. chinensis (Chinese soft-hair kiwi),1590841,32913,"C:93.8%[S:71.0%,D:22.7%],F:2.5%,M:3.8%,n:2326",Standard,Chinese soft-hair kiwi
+UP000187609,Nicotiana attenuata (Coyote tobacco),49451,32954,"C:97.4%[S:94.2%,D:3.2%],F:1.1%,M:1.5%,n:5950",Unknown,Coyote tobacco
+UP000008694,Arabidopsis lyrata subsp. lyrata (Lyre-leaved rock-cress),81972,32113,"C:95.9%[S:94.3%,D:1.6%],F:0.5%,M:3.5%,n:4596",Unknown,Lyre-leaved rock-cress
+UP000006038,Oryza brachyantha (malo sina),4533,31989,"C:90.1%[S:88.2%,D:2.0%],F:4.8%,M:5.1%,n:4896",Standard,malo sina
+UP000327085,Prunus dulcis (Almond) (Amygdalus dulcis),3755,31934,"C:96.8%[S:76.9%,D:19.9%],F:0.6%,M:2.6%,n:2326",Standard,Almond
+UP000030687,Citrus clementina (Clementine) (Citrus deliciosa x Citrus sinensis),85681,31273,"C:93.5%[S:71.7%,D:21.8%],F:3.9%,M:2.7%,n:2326",Unknown,Clementine
+UP000188354,Lupinus angustifolius (Narrow-leaved blue lupine),3871,31106,"C:88.9%[S:69.0%,D:19.9%],F:1.8%,M:9.2%,n:5366",Standard,Narrow-leaved blue lupine
+UP001189624,Sphenostylis stenocarpa,92480,30727,"C:91.4%[S:88.5%,D:2.9%],F:2.0%,M:6.6%,n:5366",Close to standard (low value),Sphenostylis stenocarpa
+UP000515124,Prunus avium (Cherry) (Cerasus avium),42229,30515,"C:98.1%[S:69.8%,D:28.3%],F:0.7%,M:1.2%,n:2326",Standard,Cherry
+UP000000226,Phaseolus vulgaris (Kidney bean) (French bean),3885,30360,"C:98.1%[S:83.2%,D:14.9%],F:1.1%,M:0.9%,n:5366",Unknown,Kidney bean
+UP000291084,Vigna angularis var. angularis,157739,30270,"C:93.6%[S:91.8%,D:1.8%],F:1.2%,M:5.2%,n:5366",Close to standard (low value),Vigna angularis var. angularis
+UP000583929,Cannabis sativa (Hemp) (Marijuana),3483,30192,"C:92.1%[S:59.6%,D:32.5%],F:1.8%,M:6.1%,n:2326",Standard,Hemp
+UP000009183,Vitis vinifera (Grape),29760,29907,"C:93.3%[S:91.6%,D:1.7%],F:3.4%,M:3.4%,n:2326",Close to standard (low value),Grape
+UP000504604,Sesamum indicum (Oriental sesame) (Sesamum orientale),4182,29713,"C:98.5%[S:63.6%,D:35.0%],F:0.3%,M:1.1%,n:2326",Standard,Oriental sesame
+UP000188268,Corchorus capsularis (Jute),210143,29098,"C:87.1%[S:85.0%,D:2.2%],F:3.7%,M:9.2%,n:2326",Unknown,Jute
+UP000030689,Eutrema salsugineum (Saltwater cress) (Sisymbrium salsugineum),72664,28349,"C:97.6%[S:89.0%,D:8.6%],F:0.8%,M:1.6%,n:4596",Close to standard (low value),Saltwater cress
+UP000017836,Amborella trichopoda,13333,27371,"C:90.3%[S:88.5%,D:1.8%],F:5.1%,M:4.6%,n:1614",Close to standard (low value),Amborella trichopoda
+UP000243975,Cynara cardunculus var. scolymus (Globe artichoke) (Cynara scolymus),59895,26434,"C:86.2%[S:81.6%,D:4.7%],F:4.8%,M:8.9%,n:2326",Unknown,Globe artichoke
+UP000295252,Coffea canephora (Robusta coffee),49390,25401,"C:92.8%[S:90.7%,D:2.1%],F:3.3%,M:3.9%,n:2326",Close to standard (low value),Robusta coffee
+UP000089565,Cucumis melo (Muskmelon),3656,25057,"C:92.9%[S:66.9%,D:26.1%],F:0.2%,M:6.8%,n:2326",Close to standard (low value),Muskmelon
+UP000243459,Asparagus officinalis (Garden asparagus),4686,24059,"C:62.4%[S:60.0%,D:2.4%],F:15.2%,M:22.3%,n:3236",Unknown,Garden asparagus
+UP000029981,Cucumis sativus (Cucumber),3659,23744,"C:91.9%[S:90.1%,D:1.8%],F:4.0%,M:4.1%,n:2326",Unknown,Cucumber
+UP000092600,Ananas comosus (Pineapple) (Ananas ananas),4615,23408,"C:79.2%[S:67.8%,D:11.4%],F:3.6%,M:17.3%,n:4896",Close to standard (low value),Pineapple
+UP000029120,Arabis alpina (Alpine rock-cress),50452,23245,"C:85.1%[S:78.7%,D:6.4%],F:2.0%,M:12.9%,n:4596",Unknown,Alpine rock-cress
+UP000244005,Marchantia polymorpha (Common liverwort) (Marchantia aquatica),3197,21920,"C:87.5%[S:68.8%,D:18.6%],F:1.2%,M:11.3%,n:1614",Unknown,Common liverwort
+UP000006906,Chlamydomonas reinhardtii (Chlamydomonas smithii),3055,18829,"C:98.9%[S:92.9%,D:6.1%],F:0.3%,M:0.7%,n:1519",Unknown,Chlamydomonas smithii
+UP001162541,Marchantia polymorpha subsp. ruderalis,1480154,16057,"C:87.3%[S:68.6%,D:18.7%],F:1.2%,M:11.5%,n:1614",Close to standard (low value),Marchantia polymorpha subsp. ruderalis
+UP000012073,Chondrus crispus (Carrageen Irish moss) (Polymorpha crispa),2769,9598,"C:63.9%[S:62.0%,D:2.0%],F:7.5%,M:28.6%,n:255",Unknown,Carrageen Irish moss
+UP000035740,Beta vulgaris subsp. vulgaris (Beet),3555,7679,"C:18.5%[S:16.2%,D:2.3%],F:0.7%,M:80.7%,n:2326",Close to standard (low value),Beet
+UP000001568,Ostreococcus lucimarinus (strain CCE9901),436017,7403,"C:97.4%[S:94.7%,D:2.8%],F:1.3%,M:1.3%,n:1519",Unknown,Ostreococcus lucimarinus
+UP000030680,Galdieria sulphuraria (Red alga),130081,7035,"C:78.0%[S:67.8%,D:10.2%],F:7.8%,M:14.1%,n:255",Unknown,Red alga
+UP000806378,Corymbia citriodora subsp. variegata,360336,6427,"C:11.6%[S:8.5%,D:3.1%],F:1.3%,M:87.1%,n:2326",Close to standard (low value),Corymbia citriodora subsp. variegata
+UP000007014,Cyanidioschyzon merolae (strain NIES-3377 / 10D) (Unicellular red alga),280699,5029,"C:72.5%[S:71.4%,D:1.2%],F:6.7%,M:20.8%,n:255",Unknown,Unicellular red alga
+UP000030711,Eucalyptus grandis (Flooded gum),71139,2330,"C:92.1%[S:63.5%,D:28.6%],F:3.2%,M:4.6%,n:2326",Unknown,Flooded gum
